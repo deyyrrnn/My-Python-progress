@@ -12,8 +12,8 @@ ttl = datetime.date(2005,2,23)
 print(ttl)
 print(f"Hari itu adalah hari = {ttl:%A}")
 
-## PENDETEKSI UMUR
-print("\n", 5*"–"+"PREDIKSI UMUR"+"–"*5)
+## KALKULATOR UMUR
+print("\n", 5*"–"+"KALKULATOR UMUR"+"–"*5)
 ## INPUT
 print("Silahkan masukkan tanggal,\nbulan, dan tahun lahir anda\n")
 tanggal = int(input("Tanggal \t : "))
